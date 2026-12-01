@@ -1,3 +1,4 @@
 # Ignore everything in datasets/ except the README
 datasets/*
 !datasets/README.md
+projects/*/data
